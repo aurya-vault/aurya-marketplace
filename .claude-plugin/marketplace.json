@@ -1,0 +1,19 @@
+{
+  "name": "aurya",
+  "description": "极光官方插件市场",
+  "owner": {
+    "name": "aurya"
+  },
+  "plugins": [
+    {
+      "name": "advisor",
+      "description": "常驻模型遇到需要强判断的问题时,向另一个模型(顾问)咨询一次。可自带端点,也可直接用星枢项目。",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/aurya-vault/aurya-marketplace.git",
+        "path": "plugins/advisor",
+        "ref": "advisor-v0.8.0"
+      }
+    }
+  ]
+}
