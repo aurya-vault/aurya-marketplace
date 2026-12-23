@@ -1,0 +1,30 @@
+{
+  "name": "@aurya-vault/plugin-advisor",
+  "private": true,
+  "version": "0.8.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "LICENSE",
+    "plugin.json",
+    "mcp.json",
+    ".claude-plugin/plugin.json",
+    ".mcp.json",
+    "SETUP.md",
+    "skills/advisor/SKILL.md",
+    "server/advisor.mjs",
+    "server/chat.mjs",
+    "server/config.mjs",
+    "server/core.mjs",
+    "server/link.mjs",
+    "server/lock.mjs",
+    "server/setup.mjs",
+    "server/util.mjs"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "advisor",
+  "version": "0.8.0",
+  "description": "常驻模型遇到需要强判断的问题时,向另一个模型(顾问)咨询一次。可自带端点,也可直接用星枢项目。",
+  "author": {
+    "name": "aurya"
+  },
+  "license": "MIT",
+  "keywords": [
+    "advisor",
+    "mcp",
+    "skill",
+    "aurya-chat"
+  ]
+}
